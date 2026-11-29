@@ -1,0 +1,7 @@
+services:
+  linux-lab:
+    build: .
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./labs:/labs
